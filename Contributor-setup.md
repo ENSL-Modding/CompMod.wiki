@@ -7,6 +7,6 @@ Open a terminal and navigate to the location where you want your working reposit
 Navigate into the repo in your terminal and setup your remote.
 
 ```git remote -v
-git remote add upstream https://github.com/enslcompmod/CompMod.git```
+git remote add upstream https://github.com/enslcompmod/CompMod.git
 
 Create a new local branch to make your changes. Once done,
